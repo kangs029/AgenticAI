@@ -1,6 +1,6 @@
 import tiktoken
 
-text = "Database normalization is asked in faang interviews"
+text = "I want to play cricket"
 enc = tiktoken.encoding_for_model("gpt-4o")  # pick the model
 tokens = enc.encode(text)
 
